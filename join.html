@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow"><!-- remove after the lawyer signs off -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Join Options Workstation</title>
+<meta name="description" content="Trading software that scans, scores and manages options trades on your own Webull account, with hard risk limits you control.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#06080c}
+a{color:#5fd4ff}a:hover{color:#9be4ff}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:12px;font-weight:600;text-decoration:none}
+.card{background:linear-gradient(180deg,#0f151d,#0b1016);border:1px solid #1d2733;border-radius:18px}
+details>summary{cursor:pointer;list-style:none}details>summary::-webkit-details-marker{display:none}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(78,240,166,.7)}70%{box-shadow:0 0 0 9px rgba(78,240,166,0)}100%{box-shadow:0 0 0 0 rgba(78,240,166,0)}}
+.live{animation:pulse 2s infinite}
+@media (prefers-reduced-motion: reduce){.live{animation:none}}
+@media (max-width: 820px){.cols{grid-template-columns:minmax(0,1fr) !important}.cols4{grid-template-columns:repeat(2,minmax(0,1fr)) !important}.hero-h{font-size:42px !important;letter-spacing:-1px !important}.sec-h{font-size:32px !important}}
+
+html{scroll-behavior:smooth}@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+.plan{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border:1px solid #263241;border-radius:12px;background:#0a0f15;cursor:pointer}
+.plan:has(input:checked){border-color:#4ef0a6;box-shadow:0 0 0 1px #4ef0a6 inset}
+.plan input{accent-color:#4ef0a6;margin-top:4px;width:18px;height:18px;flex:none}
+.plan b{display:block}.plan small{display:block;color:#9fb0c2;font-size:13px;margin-top:2px}
+#pay[disabled]{opacity:.6;cursor:wait}
+
+/* Faint sideways candlestick chart behind the hero (decoration only, no real data) */
+.chart-bg { position: relative; isolation: isolate; }
+.chart-bg::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 720px; z-index: -1; pointer-events: none;
+  background: url("chart-bg.svg") center / cover no-repeat; opacity: .2;
+  -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 22%, #000 70%, transparent 100%);
+          mask-image: linear-gradient(180deg, transparent 0%, #000 22%, #000 70%, transparent 100%); }
+</style>
+</head>
+<body>
+<div style="background: #06080c; color: #e8eef5; font-family: Inter, system-ui, sans-serif; font-size: 16px; line-height: 1.55">
+
+<header style="border-bottom: 1px solid #141c26; background: #070a0f">
+<div style="max-width: 1200px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; gap: 20px">
+<a href="index.html" style="display: flex; align-items: center; gap: 10px; color: #e8eef5; text-decoration: none; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 19px"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 28 28"><rect width="28" height="28" rx="8" fill="#5fd4ff"></rect><path d="M6 19l5-6 4 3 7-9" fill="none" stroke="#06080c" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>Options Workstation</a>
+<a href="index.html" style="margin-left: auto; color: #9fb0c2; text-decoration: none; font-size: 15px">← Back to home</a>
+</div>
+</header><div class="chart-bg"><main style="max-width: 1100px; margin: 0 auto; padding: 56px 24px 72px; display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start">
+<section class="card" style="flex: 1 1 520px; min-width: 0; padding: 32px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 6px"><div style="font-size: 13px; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase; color: #5fd4ff">Step 1 of 3 · Join</div><h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 38px; letter-spacing: -1px">Create your membership</h1><p style="margin: 0; color: #9fb0c2">Pay securely with Stripe. Your license key appears on the next page and is emailed to you straight away.</p></div>
+<fieldset style="border: 0; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px"><legend style="font-size: 14px; font-weight: 600; margin-bottom: 8px">Choose a plan</legend>
+<label class="plan"><input type="radio" name="plan" value="MONTHLY" checked><span><b>Pro, monthly</b><small>$100 / month, or $50 with a discount code</small></span></label>
+<label class="plan"><input type="radio" name="plan" value="YEARLY"><span><b>Pro, yearly</b><small>$1,000 / year (about 2 months free)</small></span></label>
+<label class="plan"><input type="radio" name="plan" value="TRIAL"><span><b>14-day free trial</b><small>Paper mode only. Card needed; charged $100 / month after 14 days unless you cancel</small></span></label>
+</fieldset>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="name" style="font-size: 14px; font-weight: 600">Full name</label><input id="name" autocomplete="name" maxlength="120" style="width: 100%; box-sizing: border-box; min-height: 48px; background: #0a0f15; border: 1px solid #263241; border-radius: 12px; color: #e8eef5; padding: 0 14px; font: inherit"></div>
+<div style="display: flex; flex-direction: column; gap: 6px"><label for="email" style="font-size: 14px; font-weight: 600">Email</label><input id="email" type="email" autocomplete="email" maxlength="200" placeholder="you@example.com" style="width: 100%; box-sizing: border-box; min-height: 48px; background: #0a0f15; border: 1px solid #263241; border-radius: 12px; color: #e8eef5; padding: 0 14px; font: inherit"><span style="font-size: 13px; color: #9fb0c2">Your license key and receipts go here.</span></div>
+<div id="code-row" style="display: flex; flex-direction: column; gap: 6px"><label for="code" style="font-size: 14px; font-weight: 600">Discount code <span style="color: #9fb0c2; font-weight: 400">(optional)</span></label>
+<input id="code" placeholder="e.g. FOUNDING50" maxlength="40" style="width: 100%; box-sizing: border-box; min-height: 48px; background: #0a0f15; border: 1px solid #263241; border-radius: 12px; color: #e8eef5; padding: 0 14px; font: inherit; font-family: 'JetBrains Mono', ui-monospace, monospace; text-transform: uppercase">
+<span style="font-size: 13px; color: #4ef0a6">A valid code makes Pro $50 / month. It's checked at checkout.</span></div>
+<label style="display: flex; gap: 12px; align-items: flex-start; font-size: 14px; color: #c9d4df; cursor: pointer"><input id="agree" type="checkbox" style="width: 20px; height: 20px; margin-top: 2px; accent-color: #4ef0a6; flex: none"><span>I understand options and futures trading carries a risk of loss, that this is trading software and not investment advice, and I agree to the <a href="terms.html">Terms</a> and <a href="risk.html">Risk disclosure</a>.</span></label>
+<div id="msg" role="alert" style="display: none; border: 1px solid #5e2a32; background: #2a1014; color: #ffc9ce; border-radius: 12px; padding: 12px 14px; font-size: 14px"></div>
+<button id="pay" type="button" style="display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 56px; border: 0; border-radius: 12px; background: #4ef0a6; color: #06080c; font: inherit; font-weight: 700; font-size: 17px; cursor: pointer; box-shadow: 0 0 26px rgba(78,240,166,.35)"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#06080c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg><span id="pay-label">Continue to secure checkout</span></button>
+<div style="font-size: 13px; color: #9fb0c2; text-align: center">Card payments are handled by Stripe; we never see your card number. Cancel anytime.</div>
+</section>
+<aside class="card" style="flex: 1 1 340px; min-width: 0; padding: 28px; display: flex; flex-direction: column; gap: 16px; border-color: #16402d">
+<h2 style="margin: 0; font-size: 13px; font-weight: 600; color: #9fb0c2; text-transform: uppercase; letter-spacing: 1.2px">Your plan</h2>
+<div style="display: flex; justify-content: space-between; align-items: baseline"><span id="sum-plan" style="font-family: 'Space Grotesk', sans-serif; font-size: 24px; font-weight: 700">Pro, monthly</span><span id="sum-price" style="font-family: 'Space Grotesk', sans-serif; font-size: 24px; font-weight: 700">$100</span></div>
+<div id="sum-code" style="display: flex; justify-content: space-between; color: #4ef0a6; font-size: 15px"><span>Discount code</span><span>$50 / month if valid</span></div>
+<div style="border-top: 1px solid #1d2733; padding-top: 14px; display: flex; justify-content: space-between; align-items: baseline"><span style="font-weight: 600">Due today</span><span id="sum-due" style="font-family: 'Space Grotesk', sans-serif; font-size: 30px; font-weight: 700">$100.00</span></div>
+<div id="sum-note" style="font-size: 13px; color: #9fb0c2">Renews monthly. Cancel anytime.</div>
+<div style="border-top: 1px solid #1d2733; padding-top: 14px; display: flex; flex-direction: column; gap: 8px; font-size: 14px; color: #c9d4df"><div style="font-weight: 600; color: #e8eef5">What happens next</div><div>1. Pay securely with Stripe</div><div>2. Your license key appears straight away and is emailed to you</div><div>3. Click "Deploy my bot" and follow the setup wizard</div></div>
+<div style="font-size: 13px; color: #9fb0c2">Not included: Railway hosting (about $5 / month) and any broker fees, paid to them directly.</div>
+</aside>
+</main></div><footer style="border-top: 1px solid #141c26; background: #070a0f"><div style="max-width: 1200px; margin: 0 auto; padding: 26px 24px; font-size: 13px; color: #9fb0c2">Options and futures trading involves substantial risk of loss. Options Workstation is trading software, not investment advice. © 2027 Options Workstation LLC · <a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a> · <a href="risk.html">Risk disclosure</a></div></footer>
+</div>
+<script src="site-config.js"></script>
+<script>
+(function () {
+  var cfg = window.OWS_CONFIG || {};
+  var $ = function (id) { return document.getElementById(id); };
+  var PLANS = {
+    MONTHLY: { name: "Pro, monthly", price: "$100", due: "$100.00", note: "Renews monthly. Cancel anytime.", code: true },
+    YEARLY: { name: "Pro, yearly", price: "$1,000", due: "$1,000.00", note: "Renews yearly. Cancel anytime.", code: false },
+    TRIAL: { name: "14-day free trial", price: "$0", due: "$0.00", note: "Paper mode only. Then $100 / month (or $50 with a code) unless you cancel before day 14.", code: true }
+  };
+  function plan() { return document.querySelector('input[name="plan"]:checked').value; }
+  function show() {
+    var p = PLANS[plan()];
+    $("sum-plan").textContent = p.name; $("sum-price").textContent = p.price;
+    $("sum-due").textContent = p.due; $("sum-note").textContent = p.note;
+    $("code-row").style.display = p.code ? "" : "none"; $("sum-code").style.display = p.code ? "flex" : "none";
+  }
+  function fail(t) { var m = $("msg"); m.textContent = t; m.style.display = "block"; }
+  document.querySelectorAll('input[name="plan"]').forEach(function (r) { r.addEventListener("change", show); });
+  if (/[?&]cancelled=1/.test(location.search)) fail("Checkout was cancelled. Nothing was charged.");
+  if (!cfg.botApiUrl) {
+    $("pay-label").textContent = "Sign-up opens soon: email us";
+  }
+  $("pay").addEventListener("click", function () {
+    $("msg").style.display = "none";
+    var name = $("name").value.trim(), email = $("email").value.trim(), code = $("code").value.trim();
+    if (!cfg.botApiUrl) {
+      location.href = "mailto:" + cfg.contactEmail + "?subject=" + encodeURIComponent("Options Workstation membership");
+      return;
+    }
+    if (!name) return fail("Please enter your name.");
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return fail("Please enter a valid email.");
+    if (!$("agree").checked) return fail("Please tick the box to confirm you understand the risks and agree to the Terms.");
+    var btn = $("pay"); btn.disabled = true; $("pay-label").textContent = "Opening secure checkout...";
+    fetch(cfg.botApiUrl + "/api/billing/v1/checkout", {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ plan: plan(), name: name, email: email, code: PLANS[plan()].code ? code : null })
+    }).then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
+      .then(function (res) {
+        if (res.ok && res.j.url) { location.href = res.j.url; return; }
+        fail(res.j.detail || "Something went wrong. Please try again.");
+        btn.disabled = false; $("pay-label").textContent = "Continue to secure checkout";
+      })
+      .catch(function () {
+        fail("Couldn't reach the sign-up server. Please try again in a minute.");
+        btn.disabled = false; $("pay-label").textContent = "Continue to secure checkout";
+      });
+  });
+  show();
+})();
+</script>
+</body>
+</html>

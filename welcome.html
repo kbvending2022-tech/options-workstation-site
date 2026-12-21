@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow"><!-- remove after the lawyer signs off -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Welcome to Options Workstation</title>
+<meta name="description" content="Trading software that scans, scores and manages options trades on your own Webull account, with hard risk limits you control.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#06080c}
+a{color:#5fd4ff}a:hover{color:#9be4ff}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:12px;font-weight:600;text-decoration:none}
+.card{background:linear-gradient(180deg,#0f151d,#0b1016);border:1px solid #1d2733;border-radius:18px}
+details>summary{cursor:pointer;list-style:none}details>summary::-webkit-details-marker{display:none}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(78,240,166,.7)}70%{box-shadow:0 0 0 9px rgba(78,240,166,0)}100%{box-shadow:0 0 0 0 rgba(78,240,166,0)}}
+.live{animation:pulse 2s infinite}
+@media (prefers-reduced-motion: reduce){.live{animation:none}}
+@media (max-width: 820px){.cols{grid-template-columns:minmax(0,1fr) !important}.cols4{grid-template-columns:repeat(2,minmax(0,1fr)) !important}.hero-h{font-size:42px !important;letter-spacing:-1px !important}.sec-h{font-size:32px !important}}
+
+html{scroll-behavior:smooth}@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div style="background: #06080c; color: #e8eef5; font-family: Inter, system-ui, sans-serif; font-size: 16px; line-height: 1.55">
+
+<header style="border-bottom: 1px solid #141c26; background: #070a0f">
+<div style="max-width: 1200px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; gap: 20px">
+<a href="index.html" style="display: flex; align-items: center; gap: 10px; color: #e8eef5; text-decoration: none; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 19px"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 28 28"><rect width="28" height="28" rx="8" fill="#5fd4ff"></rect><path d="M6 19l5-6 4 3 7-9" fill="none" stroke="#06080c" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>Options Workstation</a>
+<a href="index.html" style="margin-left: auto; color: #9fb0c2; text-decoration: none; font-size: 15px">← Back to home</a>
+</div>
+</header><main style="max-width: 1100px; margin: 0 auto; padding: 56px 24px 72px; display: flex; flex-direction: column; gap: 28px">
+<section style="display: flex; flex-direction: column; gap: 12px; align-items: flex-start">
+<div style="display: inline-flex; align-items: center; gap: 9px; font-size: 13px; font-weight: 600; color: #4ef0a6; background: #0c1f17; border: 1px solid #16402d; padding: 7px 14px; border-radius: 999px"><span class="live" style="width: 8px; height: 8px; border-radius: 50%; background: #4ef0a6"></span><span id="badge">Welcome</span></div>
+<h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 48px; letter-spacing: -1.5px; line-height: 1.05">You're in. Let's set up your bot.</h1>
+<p id="lead" style="margin: 0; color: #b8c5d3; font-size: 18px; max-width: 680px">Your license key was emailed to you when you paid. Paste it in step 1 of the setup wizard.</p>
+</section>
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: stretch">
+<section class="card" style="flex: 1 1 440px; min-width: 0; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; font-size: 13px; font-weight: 600; color: #9fb0c2; text-transform: uppercase; letter-spacing: 1.2px">Step 2 · Your license key</h2>
+<div style="display: flex; gap: 8px; flex-wrap: wrap"><input id="key" aria-label="License key" readonly value="See your welcome email" style="flex: 1 1 240px; min-width: 0; min-height: 50px; background: #0a0f15; border: 1px solid #263241; border-radius: 12px; color: #e8eef5; padding: 0 14px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 15px"><button id="copy" type="button" style="min-height: 50px; padding: 0 20px; border-radius: 12px; border: 1px solid #263241; background: #151d27; color: #e8eef5; font: inherit; font-weight: 600">Copy</button></div>
+<p style="margin: 0; font-size: 14px; color: #9fb0c2">You'll paste this into your bot's welcome screen after it's created. Keep it private: it's how your bot proves it's yours.</p>
+</section>
+<section class="card" style="flex: 1 1 440px; min-width: 0; padding: 28px; display: flex; flex-direction: column; gap: 14px; border-color: #16402d">
+<h2 style="margin: 0; font-size: 13px; font-weight: 600; color: #9fb0c2; text-transform: uppercase; letter-spacing: 1.2px">Step 3 · Deploy your copy</h2>
+<a id="deploy" href="https://railway.com/deploy/4mitYW?referralCode=K5L_Mc&amp;utm_medium=integration&amp;utm_source=template&amp;utm_campaign=generic" style="display: flex; align-items: center; justify-content: center; min-height: 56px; border-radius: 12px; background: #4ef0a6; color: #06080c; font-weight: 700; font-size: 17px; text-decoration: none; box-shadow: 0 0 26px rgba(78,240,166,.35)">Deploy my bot on Railway</a>
+<ol style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: #c9d4df"><li>Sign in to Railway with Google or GitHub (hosting is about $5 / month).</li><li>Click <b>Deploy</b>, then <b>Deploy</b> again on the next screen. Skip <b>Configure</b>: there's nothing you need to fill in.</li><li>Wait about 2 minutes for your bot's card to say <b>Online</b>, then click the link on the card.</li><li>Paste your license key, choose a password, then tap <b>Install on this device</b>.</li></ol>
+</section>
+</div>
+<section class="card" style="padding: 28px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; align-items: baseline"><h2 style="margin: 0; font-size: 13px; font-weight: 600; color: #9fb0c2; text-transform: uppercase; letter-spacing: 1.2px">Then: the setup wizard opens in your app</h2><span style="font-size: 14px; color: #9fb0c2">About 15 minutes</span></div>
+<ol style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px 24px" class="cols"><li style="display: flex; gap: 14px; align-items: flex-start"><span style="flex: none; width: 30px; height: 30px; border-radius: 9px; background: #10202c; color: #5fd4ff; font-family: 'Space Grotesk', sans-serif; font-weight: 700; display: grid; place-items: center">1</span><div><div style="font-weight: 600">Welcome</div><div style="color: #9fb0c2; font-size: 14px">Confirms your license is active (Pro, or Pro with your discount).</div></div></li><li style="display: flex; gap: 14px; align-items: flex-start"><span style="flex: none; width: 30px; height: 30px; border-radius: 9px; background: #10202c; color: #5fd4ff; font-family: 'Space Grotesk', sans-serif; font-weight: 700; display: grid; place-items: center">2</span><div><div style="font-weight: 600">Connect Webull</div><div style="color: #9fb0c2; font-size: 14px">Paste your own Webull API keys. The wizard tests the connection. Keys stay on your server.</div></div></li><li style="display: flex; gap: 14px; align-items: flex-start"><span style="flex: none; width: 30px; height: 30px; border-radius: 9px; background: #10202c; color: #5fd4ff; font-family: 'Space Grotesk', sans-serif; font-weight: 700; display: grid; place-items: center">3</span><div><div style="font-weight: 600">Phone alerts</div><div style="color: #9fb0c2; font-size: 14px">Scan a QR code to get push alerts on your phone.</div></div></li><li style="display: flex; gap: 14px; align-items: flex-start"><span style="flex: none; width: 30px; height: 30px; border-radius: 9px; background: #10202c; color: #5fd4ff; font-family: 'Space Grotesk', sans-serif; font-weight: 700; display: grid; place-items: center">4</span><div><div style="font-weight: 600">AI (optional)</div><div style="color: #9fb0c2; font-size: 14px">Paste an Anthropic API key for the daily review and chart reads, or skip.</div></div></li><li style="display: flex; gap: 14px; align-items: flex-start"><span style="flex: none; width: 30px; height: 30px; border-radius: 9px; background: #10202c; color: #5fd4ff; font-family: 'Space Grotesk', sans-serif; font-weight: 700; display: grid; place-items: center">5</span><div><div style="font-weight: 600">Risk settings</div><div style="color: #9fb0c2; font-size: 14px">Starting balance, risk per trade (2% default), and which switches start on.</div></div></li><li style="display: flex; gap: 14px; align-items: flex-start"><span style="flex: none; width: 30px; height: 30px; border-radius: 9px; background: #10202c; color: #5fd4ff; font-family: 'Space Grotesk', sans-serif; font-weight: 700; display: grid; place-items: center">6</span><div><div style="font-weight: 600">Done</div><div style="color: #9fb0c2; font-size: 14px">Your bot starts in paper mode with simulated money. Live trading stays locked.</div></div></li></ol>
+</section>
+<section style="display: flex; flex-wrap: wrap; gap: 24px">
+<div class="card" style="flex: 1 1 320px; min-width: 0; padding: 24px"><div style="font-weight: 600; margin-bottom: 6px">Need help with Webull API access?</div><div style="color: #9fb0c2; font-size: 14px">Most questions are about this step. Email <a href="mailto:support@getoptionsworkstation.com">support@getoptionsworkstation.com</a> and we'll walk you through it.</div></div>
+<div class="card" style="flex: 1 1 320px; min-width: 0; padding: 24px"><div style="font-weight: 600; margin-bottom: 6px">Stuck anywhere?</div><div style="color: #9fb0c2; font-size: 14px">Email <a href="#">support@getoptionsworkstation.com</a>. Include your license key, never your passwords or broker keys.</div></div>
+</section>
+</main><footer style="border-top: 1px solid #141c26; background: #070a0f"><div style="max-width: 1200px; margin: 0 auto; padding: 26px 24px; font-size: 13px; color: #9fb0c2">Options and futures trading involves substantial risk of loss. Options Workstation is trading software, not investment advice. © 2027 Options Workstation LLC · <a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a> · <a href="risk.html">Risk disclosure</a></div></footer>
+</div>
+<script src="site-config.js"></script>
+<script>
+(function () {
+  var cfg = window.OWS_CONFIG || {};
+  var $ = function (id) { return document.getElementById(id); };
+  if (cfg.deployUrl) $("deploy").href = cfg.deployUrl;
+  $("copy").addEventListener("click", function () {
+    var k = $("key").value;
+    if (!/^OWS-/.test(k)) return;
+    (navigator.clipboard ? navigator.clipboard.writeText(k) : Promise.reject()).then(function () {
+      $("copy").textContent = "Copied";
+    }, function () { $("key").select(); });
+  });
+  var m = /[?&]session_id=(cs_[A-Za-z0-9_]+)/.exec(location.search);
+  if (!m || !cfg.botApiUrl) return;
+  $("badge").textContent = "Payment received · creating your key...";
+  $("key").value = "Creating your key...";
+  var tries = 0;
+  (function poll() {
+    fetch(cfg.botApiUrl + "/api/billing/v1/welcome?session_id=" + m[1])
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (j) {
+        if (j && j.key) {
+          $("key").value = j.key;
+          $("badge").textContent = j.tier === "TRIAL" ? "Payment set up · 14-day trial active" : "Payment received · Pro active";
+          $("lead").textContent = "Welcome, " + j.name + ". Your key is below" + (j.emailed ? " and we've emailed it to you too" : "") + ". Copy it now and keep it somewhere safe: this page only shows it for an hour.";
+        } else if (++tries < 30) { setTimeout(poll, 2000); }
+        else { $("key").value = "Check your email"; $("badge").textContent = "Payment received"; $("lead").textContent = "Your key is taking longer than usual. It will arrive by email; if it doesn't within 10 minutes, contact us."; }
+      })
+      .catch(function () { if (++tries < 30) setTimeout(poll, 2000); });
+  })();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /
+# Hidden from search engines until the lawyer signs off. Then change to "Allow: /".
